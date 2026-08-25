@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37314.3 d17.14
+VisualStudioVersion = 17.14.37314.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductServices", "ProductServices\ProductServices.csproj", "{58CF324D-8A88-42C8-B783-E31EB3F978F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderService", "OrderService\OrderService.csproj", "{F28BC5AC-7968-401D-9C32-F8A6AA26C63F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{58CF324D-8A88-42C8-B783-E31EB3F978F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{58CF324D-8A88-42C8-B783-E31EB3F978F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{58CF324D-8A88-42C8-B783-E31EB3F978F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F28BC5AC-7968-401D-9C32-F8A6AA26C63F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F28BC5AC-7968-401D-9C32-F8A6AA26C63F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F28BC5AC-7968-401D-9C32-F8A6AA26C63F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F28BC5AC-7968-401D-9C32-F8A6AA26C63F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
